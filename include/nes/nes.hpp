@@ -1,0 +1,27 @@
+#pragma once
+
+// Umbrella header for NanoEventSourcing (`nes::core`).
+
+#include "nes/application.hpp"
+#include "nes/archiver.hpp"
+#include "nes/audit.hpp"
+#include "nes/clock.hpp"
+#include "nes/codec.hpp"
+#include "nes/config.hpp"
+#include "nes/dedup.hpp"
+#include "nes/detail/atomic_file.hpp"
+#include "nes/detail/crc32c.hpp"
+#include "nes/detail/file_lock.hpp"
+#include "nes/detail/hash.hpp"
+#include "nes/emitter.hpp"
+#include "nes/error.hpp"
+#include "nes/failover.hpp"
+#include "nes/follower.hpp"
+#include "nes/output.hpp"
+#include "nes/processor.hpp"
+#include "nes/sender.hpp"
+#include "nes/snapshot.hpp"
+#include "nes/system_messages.hpp"
+#include "nes/timer.hpp"
+#include "nes/version.hpp"
+#include "nes/wire.hpp"

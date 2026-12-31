@@ -1,0 +1,11 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(Threads)
+find_dependency(mmapq-cpp CONFIG REQUIRED)
+
+include("${CMAKE_CURRENT_LIST_DIR}/NanoEventSourcingTargets.cmake")
+
+if(TARGET nes::nano_event_sourcing AND NOT TARGET nes::core)
+    add_library(nes::core ALIAS nes::nano_event_sourcing)
+endif()
